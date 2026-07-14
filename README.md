@@ -69,5 +69,4 @@
 
 ### 📊 GitHub Stats
 
-![Nhat's GitHub stats](https://github-readme-stats.vercel.app/api?username=nhatm2400&show_icons=true&theme=radical&hide_border=true&cache_seconds=86400)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nhatm2400&layout=compact&theme=radical&hide_border=true&cache_seconds=86400)
+![GitHub Streak](https://streak-stats.demolab.com/?user=nhatm2400&theme=radical&hide_border=true)
