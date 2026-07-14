@@ -67,8 +67,21 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🚀 Featured Projects
+
+**[TEEJ — AGREEME](https://github.com/nhatm2400/TEEJ---AGREEME)** · *AWS FCJ 2025 Project*
+Legal RAG assistant for legal Q&A and contract review, built on AWS serverless architecture (Lambda, API Gateway, DynamoDB, S3, Cognito, Amplify) with Amazon Bedrock (Claude 3) as the AI engine.
+
+**[muvi-search](https://github.com/nhatm2400/muvi-search)**
+A video content search tool combining scene detection, YOLOv8 object detection, and OCR (PaddleOCR/VietOCR) with FAISS vector search to retrieve specific scenes and text from video footage.
+
+**[AABW Full Architecture](https://github.com/AABW-SixPillars/AABW_Full_Architecture)** · *AABW Hackathon 2026*
+Adaptive AML/KYT Workflow Engine — a three-tier, multi-agent system for financial compliance, combining ML-based detection, RAG-based policy retrieval, and human-in-the-loop review, deployed with Terraform-managed AWS infrastructure.
+
+---
+
+### 👀 Profile Views
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nhatm2400&theme=radical&hide_border=true" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=nhatm2400&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
