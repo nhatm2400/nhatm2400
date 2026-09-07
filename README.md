@@ -94,13 +94,15 @@ Separate visual, OCR, and ASR searchers are combined by a fusion layer to return
 
 **Key areas:** Multimodal Search · Video Retrieval · Computer Vision · OCR · ASR · YOLOv8 · FAISS · Retrieval Evaluation
 
-### [HuyenHocAI / SorcererXStreme](https://github.com/linanguyen05/SorcererXStreme-frontend)
+### SorcererXStreme
 
-The frontend for an AI-assisted spiritual-services platform built with Next.js and TypeScript. The application brings together conversational AI, tarot readings, astrology, numerology, fortune analysis, expert services, appointment flows, user profiles, and VIP features in a responsive interface with 3D and motion-based interactions.
+[Frontend](https://github.com/linanguyen05/SorcererXStreme-frontend) · [Backend](https://github.com/huynphgtr/SorcererXStreme-Backend)
 
-The frontend integrates with a private backend through a typed API client, AWS Cognito authentication, JWT-protected requests, real-time communication, and persisted Zustand stores. It also includes expert and admin workflows, avatar uploads, calendars, service packages, and deployment configuration for AWS Amplify.
+A full-stack AI platform for personalized spiritual readings and expert services. It combines a Gemini-powered conversational assistant with tarot, astrology, horoscope, numerology, and compatibility readings, alongside user and partner profiles, expert service listings, appointment flows, reminders, VIP subscriptions, and payment processing.
 
-**Key areas:** AI Product Engineering · Next.js · TypeScript · AWS Amplify · Cognito · API Integration · Zustand · Three.js · Responsive UI
+The Next.js and TypeScript frontend provides responsive dashboards, persisted client state, real-time interactions, calendars, and 3D tarot experiences. The Express and TypeScript backend exposes validated REST APIs backed by PostgreSQL and Prisma, verifies JWTs through AWS Cognito, enforces feature usage limits, processes Sepay payment webhooks, sends email notifications, and supports expert verification and service moderation through an admin dashboard. The system can run as a standard Express service or on AWS Lambda and API Gateway through the Serverless Framework, with the frontend deployed through AWS Amplify.
+
+**Key areas:** Full-Stack AI · Google Gemini · Next.js · Express · TypeScript · PostgreSQL · Prisma · AWS Cognito · AWS Lambda · API Gateway · Payments · Admin Workflows
 
 ## Current Focus
 
