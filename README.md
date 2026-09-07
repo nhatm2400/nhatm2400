@@ -62,6 +62,8 @@ The project is designed around measurable improvements rather than feature claim
 
 **Key areas:** Agentic AI · Text-to-SQL · LangGraph · RAG · PostgreSQL/pgvector · SQL safety · Evaluation · FastAPI · Streamlit
 
+<hr size="3">
+
 ### [VN-AV-DF-Capstone](https://github.com/nhatm2400/VN-AV-DF-Capstone)
 
 An audio-visual deepfake detection project built specifically for Vietnamese speech. It studies inconsistencies between speech, lip motion, facial movement, and prosody, including tonal information that is especially important in Vietnamese. Because no suitable public Vietnamese audio-visual deepfake dataset exists, the project builds a controlled pseudo-fake pipeline covering temporal desynchronization, reversed facial motion, pitch flattening, and visual anonymization.
@@ -69,6 +71,8 @@ An audio-visual deepfake detection project built specifically for Vietnamese spe
 The repository includes data collection and curation, active-speaker scoring, identity-disjoint dataset splitting, shortcut-detection gates, feature extraction, model training, and method-level evaluation. AVSP-Net V1 reached 0.809 ROC-AUC on a 2,700-clip pilot; the result also exposed weak generalization on specific manipulation types, leading to a documented no-go decision and a redesigned V2 data and model plan.
 
 **Key areas:** Multimodal Deep Learning · Audio-Visual Alignment · Deepfake Detection · PyTorch · Wav2Vec2 · Computer Vision · Data Curation · Experimental Evaluation
+
+<hr size="3">
 
 ### [AABW Full Architecture](https://github.com/AABW-SixPillars/AABW_Full_Architecture)
 
@@ -78,6 +82,8 @@ The repository covers the complete three-tier architecture: fast ML scoring, evi
 
 **Key areas:** Agentic Workflows · AML/KYT · XGBoost · RAG · Human-in-the-Loop · AWS Step Functions · Event-Driven Architecture · Terraform
 
+<hr size="3">
+
 ### [TEEJ — AGREEME](https://github.com/nhatm2400/TEEJ---AGREEME)
 
 An AI contract-intelligence proof of concept developed for AWS FCJ 2025. It supports legal question answering over Vietnamese legal documents, contract drafting from structured templates, and uploaded-contract review with summaries, risk identification, and suggested revisions.
@@ -86,6 +92,8 @@ The application uses Amazon Bedrock as its generative AI layer and a serverless 
 
 **Key areas:** Legal RAG · Contract Intelligence · Amazon Bedrock · AWS Serverless · React · TypeScript · Cognito · DynamoDB · S3
 
+<hr size="3">
+
 ### [muvi-search](https://github.com/nhatm2400/muvi-search)
 
 A multimodal video-retrieval system for locating moments in video through visual content, spoken language, and on-screen text. Its indexing pipeline performs scene detection, extracts representative frames, detects and crops objects with YOLOv8, recognizes text with PaddleOCR and VietOCR, and creates searchable representations with FAISS.
@@ -93,6 +101,8 @@ A multimodal video-retrieval system for locating moments in video through visual
 Separate visual, OCR, and ASR searchers are combined by a fusion layer to return timestamped results through a lightweight web interface. The repository also includes scripts for ground-truth creation, retrieval metrics, indexing-speed benchmarks, and comparisons between individual and fused retrieval modes.
 
 **Key areas:** Multimodal Search · Video Retrieval · Computer Vision · OCR · ASR · YOLOv8 · FAISS · Retrieval Evaluation
+
+<hr size="3">
 
 ### SorcererXStreme
 
