@@ -58,11 +58,11 @@
 
 ### [Viet-Text2SQL Agent](https://github.com/nhatm2400/viet-text2sql-agent)
 
-A bilingual analytics agent that maps Vietnamese questions to English database schemas and generates safe, executable SQL. The system uses a ReAct-style tool loop for schema inspection, glossary and example retrieval, SQL validation, execution, clarification, and chart proposals. Safety is enforced independently of the LLM through a read-only PostgreSQL role, AST-based SQL policy, execution limits, and trace logging.
+A Vietnamese Text-to-SQL prototype built with LangGraph, local Qwen3 4B, FastAPI, and Streamlit. It queries a 12-table PostgreSQL database through a bounded tool-calling loop with schema inspection, business-term lookup, clarification, chart proposals, and execution traces. SQL safety is enforced through AST validation, a read-only database role, row limits, and query timeouts.
 
-The project is designed around measurable improvements rather than feature claims: it includes an offline test mode, strict and relaxed execution-accuracy scoring, security red-team cases, and an ablation plan for schema retrieval, example retrieval, model choice, and bounded error repair. It is currently at scaffold stage; the security core, evaluation functions, and offline agent loop are implemented, while retrieval and repair remain in development.
+The agent achieved 61.0% strict and 72.6% relaxed execution accuracy on a 500-question adapted ViText2SQL subset across 15 SQLite databases. The evaluation includes resumable runs, frozen source snapshots, execution replay, and failure analysis. Local verification passed 182 tests, including 11 PostgreSQL permission and timeout checks. Benchmark results use project-specific scoring; independent review of the adaptation remains pending.
 
-**Key areas:** Agentic AI · Text-to-SQL · LangGraph · RAG · PostgreSQL/pgvector · SQL safety · Evaluation · FastAPI · Streamlit
+**Key areas:** Text-to-SQL · LangGraph · Qwen · PostgreSQL · SQL Safety · Evaluation · FastAPI · Streamlit
 
 <hr size="3">
 
