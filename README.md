@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/minh-nh%E1%BA%ADt-nguy%E1%BB%85n-7a8702369">LinkedIn</a> ·
+  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1&pp=ygUYbmV2ZXIgZ29ubmEgZ2l2ZSB5b3UgdXAgoAcB">LinkedIn</a> ·
   <a href="mailto:minhnhat178.ai@gmail.com">Email</a>
 </p>
 
